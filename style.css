@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main Wrapper */
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 875px; /* 220px sidebar + 15px gap + 640px orange box */
+}
+
+/* Title Section: Centered H1 with no border */
+.title-header {
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+}
+
+/* Second Row: Red Box + Button 1 */
+.top-controls-row {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+/* Red Box: Stretches to fill all space next to Button 1 */
+.red-box {
+ 
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.red-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px;
+  font-size: 1rem;
+}
+
+/* All Three Green Buttons: Exact Same Size */
+.green-btn {
+ 
+  background-color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 220px;
+  height: 50px;
+  flex-shrink: 0;
+}
+
+.green-btn:hover {
+  background-color: #f1f8f3;
+}
+
+/* Bottom Section Row */
+.main-content-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Left Sidebar Column */
+.left-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 220px;
+  height: 640px;
+}
+
+/* Blue Box: Blank placeholder filling vertical gap */
+.blue-box {
+
+  flex: 1;
+}
+
+/* Orange Box: Fixed 640x640px area */
+#container {
+  box-sizing: content-box;
+  border: 2px solid black;
+  width: 640px;
+  height: 640px;
+  flex-shrink: 0;
+  display: flex;
+  flex-wrap: wrap;
+
+}
